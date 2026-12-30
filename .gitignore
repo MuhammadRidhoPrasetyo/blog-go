@@ -1,3 +1,16 @@
+# Env & secrets
 .env
-blog-api
-blog-api.exe
+.env.*
+!.env.example
+
+# Go
+go-api/blog-api
+go-api/blog-api.exe
+
+# Node / Vue
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Folder referensi lokal (tidak ikut di-push)
+WriteWise_Vue_Pinia_Kategori_Tag_Terpisah/
