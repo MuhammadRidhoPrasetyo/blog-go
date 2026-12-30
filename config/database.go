@@ -12,7 +12,7 @@ import (
 	"gorm.io/gorm"
 )
 
-func ConectDatabase() *gorm.DB {
+func ConnectDatabase() *gorm.DB {
 	driver := strings.ToLower(strings.TrimSpace(os.Getenv("DB_DRIVER")))
 	dsn := os.Getenv("DB_DSN")
 
